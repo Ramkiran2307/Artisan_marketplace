@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Upload Artisan Product</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="nav">
+      <a class="logo" href="index.html">ArtisanHub</a>
+      <nav class="nav-links">
+        <a href="marketplace.html">Marketplace</a>
+        <a href="workers.html">Book a Worker</a>
+      </nav>
+    </header>
+
+    <h1>Artisan Product Upload</h1>
+
+    <form id="uploadForm" class="card" enctype="multipart/form-data">
+      <div class="form-group">
+        <label for="artisan_name">Artisan name</label>
+        <input type="text" id="artisan_name" name="artisan_name" placeholder="Your name" required />
+      </div>
+
+      <div class="form-group">
+        <label for="product_name">Product name</label>
+        <input type="text" id="product_name" name="product_name" placeholder="e.g., Handloom scarf" required />
+      </div>
+
+      <div class="form-group">
+        <label for="description">Short description</label>
+        <textarea name="description" id="description" placeholder="Describe the product in your words" required></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="price">Price (INR)</label>
+        <div class="price-input-group">
+          <input type="number" name="price" id="price" step="0.01" value="0" />
+          <button type="button" id="suggestPriceBtn" class="button ghost">Suggest Price</button>
+        </div>
+        <div id="suggestion" class="suggestion-box"></div>
+      </div>
+
+      <div class="form-group">
+        <label for="image">Product image (optional)</label>
+        <input type="file" id="image" name="image" accept="image/*" />
+      </div>
+
+      <div class="actions">
+        <button type="submit">Upload</button>
+        <a class="button ghost" href="marketplace.html">Go to Marketplace</a>
+      </div>
+
+      <p id="status" class="status"></p>
+    </form>
+  </main>
+
+  <script src="upload_script.js"></script>
+</body>
+</html>

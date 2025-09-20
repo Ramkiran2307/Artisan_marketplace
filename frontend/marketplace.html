@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Artisan Marketplace</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="nav">
+      <a class="logo" href="index.html">ArtisanHub</a>
+      <nav class="nav-links">
+        <a href="index.html">Upload</a>
+        <a href="workers.html">Book a Worker</a>
+      </nav>
+    </header>
+
+    <h1>Artisan Marketplace</h1>
+
+    <div class="toolbar">
+      <div class="search-sort">
+        <label for="searchBox" class="sr-only">Search products</label>
+        <input type="text" id="searchBox" placeholder="Search products" />
+
+        <label for="sortSelect" class="sr-only">Sort products by</label>
+        <select id="sortSelect">
+          <option value="newest">Newest</option>
+          <option value="price_low_high">Price: Low to High</option>
+          <option value="price_high_low">Price: High to Low</option>
+        </select>
+
+        <button id="searchBtn" class="button">Search</button>
+      </div>
+    </div>
+
+    <div id="products" class="grid"></div>
+    <p id="empty" class="status"></p>
+  </main>
+
+  <div id="comparisonModal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <h2 id="modalTitle">Price Comparison</h2>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="marketplace_script.js"></script>
+</body>
+</html>

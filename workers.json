@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Ravi Kumar",
+    "skill": "Plumber",
+    "service": "Leaky Faucet Repair",
+    "rating": 4.8,
+    "price": 499
+  },
+  {
+    "id": 2,
+    "name": "Sunita Sharma",
+    "skill": "Electrician",
+    "service": "Ceiling Fan Installation",
+    "rating": 4.9,
+    "price": 699
+  },
+  {
+    "id": 3,
+    "name": "Anil Verma",
+    "skill": "Painter",
+    "service": "Single Wall Painting (10x10 ft)",
+    "rating": 4.7,
+    "price": 1500
+  },
+  {
+    "id": 4,
+    "name": "Priya Singh",
+    "skill": "Mason",
+    "service": "Minor Wall Crack Repair",
+    "rating": 4.6,
+    "price": 850
+  },
+  {
+    "id": 5,
+    "name": "Deepak Rao",
+    "skill": "Plumber",
+    "service": "Drain Unclogging",
+    "rating": 4.9,
+    "price": 799
+  },
+  {
+    "id": 6,
+    "name": "Kavita Reddy",
+    "skill": "Painter",
+    "service": "Balcony Wall Touch-up",
+    "rating": 4.8,
+    "price": 999
+  },
+  {
+    "id": 7,
+    "name": "Suresh Gupta",
+    "skill": "Carpenter",
+    "service": "Wooden Chair Repair",
+    "rating": 4.7,
+    "price": 550
+  },
+  {
+    "id": 8,
+    "name": "Vikram Chauhan",
+    "skill": "Electrician",
+    "service": "New Socket Installation",
+    "rating": 4.9,
+    "price": 399
+  },
+  {
+    "id": 9,
+    "name": "Manoj Desai",
+    "skill": "Carpenter",
+    "service": "Custom Shelf Building",
+    "rating": 4.8,
+    "price": 1800
+  }
+]
